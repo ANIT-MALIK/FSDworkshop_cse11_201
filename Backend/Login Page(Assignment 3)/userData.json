@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Akshat",
+    "email": "akshat@dimension.com",
+    "role": "Grand Navigator",
+    "memberSince": "Jan 2026",
+    "destinations": 18
+  },
+  {
+    "id": 2,
+    "name": "Akarsh Deep Explorer",
+    "email": "akarsh@dimension.com",
+    "role": "Cosmic Abyssal Diver",
+    "memberSince": "Feb 2026",
+    "destinations": 14
+  },
+  {
+    "id": 3,
+    "name": "Arsh",
+    "email": "arsh@dimension.com",
+    "role": "Quantum Scout",
+    "memberSince": "Mar 2026",
+    "destinations": 9
+  },
+  {
+    "id": 4,
+    "name": "Ashwani",
+    "email": "ashwani@dimension.com",
+    "role": "Chrono Wanderer",
+    "memberSince": "Apr 2026",
+    "destinations": 22
+  },
+  {
+    "id": 5,
+    "name": "Elena Vance Updated",
+    "email": "elena.updated@dimension.com",
+    "role": "Chief Dimension Architect",
+    "memberSince": "September 2026",
+    "destinations": 1
+  },
+  {
+    "id": 6,
+    "name": "Anand",
+    "email": "anand123@gmail.com",
+    "role": "Quantum Voyager",
+    "memberSince": "September 2026",
+    "destinations": 1
+  },
+  {
+    "id": 7,
+    "name": "John Doe",
+    "email": "john@example.com",
+    "role": "Student",
+    "memberSince": "September 2026",
+    "destinations": 5
+  },
+  {
+    "id": 8,
+    "name": "Akshat Vats",
+    "email": "akshatavs1122@gmail.com",
+    "role": "Dimension Traveler",
+    "memberSince": "September 2026",
+    "destinations": 12
+  },
+  {
+    "id": 9,
+    "name": "akarshb23",
+    "email": "akarshb23@gmail.com",
+    "passwordHash": "8d81de5dd5582235572cf1c312df553d:778946537d2c16677c53db1e63f272fe1cfcf18a2d16f618fd913872c1d0e15f803e5fbcbd1ae5e3e0e36373d9684b6f4665368ae1e3e19d2c91b87679b7659c",
+    "role": "Member",
+    "memberSince": "Oct 2026"
+  }
+]
