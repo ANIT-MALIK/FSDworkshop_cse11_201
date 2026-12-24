@@ -8,17 +8,15 @@ const app = express();
 app.use(express.json());
 
 let userData = [
-  { id: 1, name: "Akshat", email: "avs@gmail.com" },
-  { id: 2, name: "Akarsh", email: "akarsh@gmail.com" },
-  { id: 3, name: "Arsh", email: "arsh@gmail.com" },
-  { id: 4, name: "Ashwani", email: "ashwani@gmail.com" },
+  { id: 1, name: "Anit", email: "am@gmail.com" },
+  { id: 2, name: "Sarthak", email: "sd@gmail.com" },
+  { id: 3, name: "Atharva", email: "ak@gmail.com" },
 ];
 
 let registeredData = [
-  { id: 1, name: "Akshat Kumar", email: "ak@gmail.com" },
-  { id: 2, name: "Akarsh", email: "akarsh@gmail.com" },
-  { id: 3, name: "Arsh", email: "arsh@gmail.com" },
-  { id: 4, name: "Anwar", email: "anwar@gmail.com" },
+  { id: 1, name: "Anit", email: "am@gmail.com" },
+  { id: 2, name: "Sarthak", email: "sd@gmail.com" },
+  { id: 3, name: "Atharva", email: "ak@gmail.com" },
 ];
 
 app.get("/", (req, res) => {
@@ -169,6 +167,31 @@ app.post("/registered", (req, res) => {
       .json({ error: "Internal Server Error", details: error.message });
   }
 });
+app.post("/test-db", async (req, res) => {
+    try {
+        const student=await student.create({
+            name:"Amisha",
+            email:"amishaa@gmail.com",
+            course:"CSE",
+        });
+        res.status(200).json({
+            message: "Student created successfully",
+            data: student,
+        });
+    } catch (error) {
+        res.status(500).json({
+            error: "Internal Server Error",
+            details: error.message,
+        });
+    }
+app.get("/test-db", async (req, res) => {
+    try {
+        const students = await student.find();
+        res.status(200).json({
+            message: "Students retrieved successfully",
+            data: students,
+        });
+    }
 
 const port = process.env.PORT;
 app.listen(port, () => {
